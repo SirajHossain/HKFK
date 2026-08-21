@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Human Kind Foundation - Homepage</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&amp;family=Source+Serif+4:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface": "#f8f9ff",
+                      "secondary": "#006d42",
+                      "on-surface": "#0b1c30",
+                      "surface-container-high": "#dce9ff",
+                      "tertiary-fixed": "#ffddb8",
+                      "on-background": "#0b1c30",
+                      "on-primary": "#ffffff",
+                      "tertiary-fixed-dim": "#ffb95f",
+                      "on-error": "#ffffff",
+                      "error-container": "#ffdad6",
+                      "on-surface-variant": "#434750",
+                      "inverse-primary": "#abc7ff",
+                      "secondary-container": "#9af6be",
+                      "on-primary-fixed": "#001b3f",
+                      "surface-variant": "#d3e4fe",
+                      "outline-variant": "#c3c6d1",
+                      "surface-dim": "#cbdbf5",
+                      "surface-tint": "#395e9b",
+                      "on-secondary": "#ffffff",
+                      "on-secondary-container": "#087347",
+                      "on-primary-fixed-variant": "#1d4682",
+                      "surface-bright": "#f8f9ff",
+                      "tertiary": "#452900",
+                      "inverse-on-surface": "#eaf1ff",
+                      "surface-container": "#e5eeff",
+                      "on-tertiary-fixed-variant": "#653e00",
+                      "surface-container-highest": "#d3e4fe",
+                      "error": "#ba1a1a",
+                      "on-tertiary": "#ffffff",
+                      "secondary-fixed-dim": "#7ed9a3",
+                      "on-tertiary-container": "#f8a00f",
+                      "primary-fixed-dim": "#abc7ff",
+                      "on-secondary-fixed-variant": "#005230",
+                      "primary-fixed": "#d7e2ff",
+                      "on-error-container": "#93000a",
+                      "on-tertiary-fixed": "#2a1700",
+                      "on-secondary-fixed": "#002110",
+                      "surface-container-low": "#eff4ff",
+                      "secondary-fixed": "#9af6be",
+                      "background": "#f8f9ff",
+                      "outline": "#737781",
+                      "on-primary-container": "#8fb3f6",
+                      "surface-container-lowest": "#ffffff",
+                      "tertiary-container": "#633d00",
+                      "primary": "#002d62",
+                      "inverse-surface": "#213145",
+                      "primary-container": "#1a4480"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "gutter": "24px",
+                      "container-max": "1280px",
+                      "stack-lg": "64px",
+                      "margin-mobile": "16px",
+                      "base": "8px",
+                      "stack-sm": "12px",
+                      "margin-desktop": "48px",
+                      "stack-md": "24px"
+              },
+              "fontFamily": {
+                      "title-lg": [
+                              "Montserrat"
+                      ],
+                      "body-lg": [
+                              "\"Source Serif 4\""
+                      ],
+                      "label-md": [
+                              "Montserrat"
+                      ],
+                      "headline-md-mobile": [
+                              "Montserrat"
+                      ],
+                      "display-lg": [
+                              "Montserrat"
+                      ],
+                      "headline-md": [
+                              "Montserrat"
+                      ],
+                      "body-md": [
+                              "\"Source Serif 4\""
+                      ],
+                      "display-lg-mobile": [
+                              "Montserrat"
+                      ]
+              },
+              "fontSize": {
+                      "title-lg": [
+                              "20px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "30px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-md-mobile": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "display-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "56px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-md": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "26px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-lg-mobile": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "700"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        body {
+            background-color: theme('colors.background');
+            color: theme('colors.on-background');
+        }
+        .text-shadow-subtle {
+            text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+      </style>
+</head>
+<body class="font-body-md text-body-md antialiased flex flex-col min-h-screen">
+<!-- TopNavBar -->
+<nav class="bg-surface-container-lowest sticky full-width top-0 z-50">
+<div class="flex justify-between items-center px-gutter py-4 w-full max-w-container-max mx-auto">
+<div class="flex items-center gap-4">
+<a class="text-title-lg font-title-lg font-bold text-primary" href="#">Human Kind Foundation</a>
+</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-primary font-bold border-b-2 border-primary pb-1" href="#">About</a>
+<a class="text-on-surface-variant font-label-md hover:text-primary transition-colors duration-200" href="#">Programs</a>
+<a class="text-on-surface-variant font-label-md hover:text-primary transition-colors duration-200" href="#">Impact</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="hidden md:block bg-tertiary-container text-on-tertiary-container px-6 py-2 rounded-full font-label-md hover:bg-tertiary transition-colors duration-200">
+                    Donate Now
+                </button>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</div>
+</div>
+</nav>
+<main class="flex-grow">
+<!-- Hero Section -->
+<section class="relative w-full h-[819px] min-h-[600px] flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover" data-alt="A powerful, wide-angle photograph of diverse community members in Kolkata, India, working together to build a community structure. Warm sunlight bathes the scene, highlighting their expressions of hope and determination. The visual style is documentary photography, highly detailed, capturing the vibrant atmosphere of grassroots activism in a warm, inviting color palette consistent with a modern humanist non-profit." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCnNCcAoP9zyPPjOH3UxZ2Oxage3kQcbb46wsOJ26cfWUcdaf1p4QYsUBAm8OdJ-o_h3p4OH0j_jD4Mei2anY0mEq0-BJgmYw_-VYBPRcWlZkdQBeEI_x34OF8qdZsiAcDp2-QtvL8UmGmIzh-4sMTLbVXdr16vaP840_ysRDcYHfn--LL_Dg-fgLsXeLzlQjCNX6H0DiRn8pO2doZQXyRN-8s3BZXuRfXAKNscziIhF2p_3d5gmfM7"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-container-max mx-auto px-gutter text-center text-on-primary">
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg mb-6 text-shadow-subtle">
+                    Empowering Lives, Building Hope
+                </h1>
+<p class="font-body-lg text-body-lg mb-8 max-w-2xl mx-auto text-shadow-subtle">
+                    Join us in our mission to uplift the underserved communities in Kasba and beyond through compassionate action and sustainable programs.
+                </p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<button class="bg-tertiary-container text-on-tertiary-container px-8 py-3 rounded-full font-label-md text-label-md hover:bg-tertiary transition-colors duration-200 shadow-lg">
+                        Donate Now
+                    </button>
+<button class="border-2 border-on-primary text-on-primary px-8 py-3 rounded-full font-label-md text-label-md hover:bg-on-primary hover:text-primary transition-colors duration-200">
+                        Learn More
+                    </button>
+</div>
+</div>
+</section>
+<!-- Our Mission -->
+<section class="py-stack-lg px-gutter max-w-container-max mx-auto text-center">
+<div class="max-w-3xl mx-auto space-y-stack-md">
+<span class="text-secondary font-label-md text-label-md uppercase tracking-widest">Our Mission</span>
+<h2 class="font-headline-md-mobile md:font-headline-md text-headline-md-mobile md:text-headline-md text-primary">
+                    Compassion in Action
+                </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+                    We are dedicated to bridging the gap between grassroots activism and structural change. Based in Kasba, Kolkata, our goal is to provide reliable, empathetic support to underserved populations, ensuring every individual has the opportunity to thrive through access to education, healthcare, and community resources.
+                </p>
+</div>
+</section>
+<!-- Current Programs -->
+<section class="bg-surface-container py-stack-lg px-gutter">
+<div class="max-w-container-max mx-auto">
+<div class="text-center mb-stack-md">
+<h2 class="font-headline-md-mobile md:font-headline-md text-headline-md-mobile md:text-headline-md text-primary mb-2">
+                        Current Programs
+                    </h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mx-auto">
+                        Focused initiatives designed to create lasting, positive change in our community.
+                    </p>
+</div>
+<div class="grid md:grid-cols-2 gap-gutter">
+<!-- Education Card -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_4px_24px_rgba(26,68,128,0.08)] transition-transform hover:-translate-y-1 duration-300">
+<div class="h-64 relative">
+<img class="w-full h-full object-cover" data-alt="A bright, hopeful image of children in a colorful classroom in Kolkata, enthusiastically raising their hands to answer a question. The lighting is soft and natural, emphasizing the warmth of the educational environment. The style is professional documentary photography, aligning with a reliable hope aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBErbNWTVXlKG2MxaQcNu3aBcfJD_YzQTym4Wf41xwwsCN46OF8dP3SoOZwA0LbziAfmeAw9GoGq4yzxnkeGFQtbPSi_PiEGzQeXd37PjywsFmaQ-rdS823D5wvfsaBvMtC0jYyCWeDK2N0Mz_yEjy-F_YWoYDF3U_P54S8alS1Sso-AjK6wLsOmdZ5DGLBYmWp8gMZVUBM79hQ_uzOONeqyhiJrEeCd8gqSvgyxANHA_KRloqjzBFu"/>
+<div class="absolute top-4 left-4 bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full font-label-md text-label-md">
+                                Education
+                            </div>
+</div>
+<div class="p-gutter">
+<h3 class="font-title-lg text-title-lg text-on-surface mb-2">Pathway to Learning</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">
+                                Providing essential educational resources, tutoring, and safe learning spaces for children from marginalized backgrounds to ensure they can achieve their academic potential.
+                            </p>
+<button class="text-primary font-label-md text-label-md flex items-center gap-2 hover:text-primary-container transition-colors">
+                                Support This Program <span class="material-symbols-outlined text-[18px]" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Health Card -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_4px_24px_rgba(26,68,128,0.08)] transition-transform hover:-translate-y-1 duration-300">
+<div class="h-64 relative">
+<img class="w-full h-full object-cover" data-alt="A compassionate medical professional in Kolkata gently examining a smiling elderly patient in a clean, well-lit community health clinic. The mood is reassuring and empathetic, captured with soft, warm lighting in a professional documentary style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdFlV2u3Q-Ydx9RRcS2akpl7GyRvH59VSUpLm8u-eukfC_Fv_LpcK78w_ZzDVqiYkIw9Fof4d1SKrG3MenA4r2XOCOWnCzlTi5LueKYKtOMYjWx-w2klFI9rVARjmIo0WitaaeoE_a_iuFJ10eMUFTQr8RsGwNNZURrnwie2jzBaAxXdQLGIV4sK6-amX18bR2Fi2g97f5hOzVvy4WfJ59jjorsEGOUPjZHbfw3XphxgCHONPz1pJN"/>
+<div class="absolute top-4 left-4 bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full font-label-md text-label-md">
+                                Health
+                            </div>
+</div>
+<div class="p-gutter">
+<h3 class="font-title-lg text-title-lg text-on-surface mb-2">Community Health Initiative</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">
+                                Delivering accessible healthcare services, preventive screenings, and nutritional support to families who lack access to standard medical facilities.
+                            </p>
+<button class="text-primary font-label-md text-label-md flex items-center gap-2 hover:text-primary-container transition-colors">
+                                Support This Program <span class="material-symbols-outlined text-[18px]" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Impact in Numbers -->
+<section class="py-stack-lg px-gutter max-w-container-max mx-auto">
+<div class="bg-primary text-on-primary rounded-xl p-gutter md:p-stack-md relative overflow-hidden">
+<!-- Decorative element -->
+<div class="absolute top-0 right-0 w-64 h-64 bg-primary-container rounded-full opacity-50 -translate-y-1/2 translate-x-1/4 blur-3xl pointer-events-none"></div>
+<div class="relative z-10 grid md:grid-cols-3 gap-8 text-center">
+<div class="space-y-2">
+<div class="font-display-lg text-display-lg text-tertiary-fixed">5,000+</div>
+<div class="font-label-md text-label-md text-primary-fixed-dim uppercase tracking-wider">Lives Touched</div>
+</div>
+<div class="space-y-2">
+<div class="font-display-lg text-display-lg text-tertiary-fixed">12</div>
+<div class="font-label-md text-label-md text-primary-fixed-dim uppercase tracking-wider">Active Programs</div>
+</div>
+<div class="space-y-2">
+<div class="font-display-lg text-display-lg text-tertiary-fixed">150+</div>
+<div class="font-label-md text-label-md text-primary-fixed-dim uppercase tracking-wider">Dedicated Volunteers</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container full-width bottom-0 mt-auto">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-stack-md px-gutter py-stack-lg max-w-container-max mx-auto border-b border-outline-variant/30">
+<div class="col-span-1 md:col-span-2 space-y-4">
+<div class="text-title-lg font-title-lg font-bold text-primary">Human Kind Foundation</div>
+<p class="text-body-md font-body-md text-on-surface-variant max-w-sm">
+                    Dedicated to local community impact and institutional trust. Bridging the gap between grassroots activism and philanthropic standards.
+                </p>
+<div class="pt-4 space-y-2">
+<div class="flex items-center gap-2 text-on-surface-variant font-body-md">
+<span class="material-symbols-outlined text-[20px]" data-icon="location_on">location_on</span>
+<span>Bose Pukur Road, Kasba, Kolkata-700042</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant font-body-md">
+<span class="material-symbols-outlined text-[20px]" data-icon="mail">mail</span>
+<span>humankindfoundation@gmail.com</span>
+</div>
+</div>
+</div>
+<div class="col-span-1">
+<h4 class="font-label-md text-label-md text-on-surface mb-4">Quick Links</h4>
+<ul class="space-y-2">
+<li><a class="text-on-surface-variant font-body-md text-body-md hover:text-secondary transition-colors" href="#">About Us</a></li>
+<li><a class="text-on-surface-variant font-body-md text-body-md hover:text-secondary transition-colors" href="#">Our Programs</a></li>
+<li><a class="text-on-surface-variant font-body-md text-body-md hover:text-secondary transition-colors" href="#">Impact Stories</a></li>
+</ul>
+</div>
+<div class="col-span-1">
+<h4 class="font-label-md text-label-md text-on-surface mb-4">Legal</h4>
+<ul class="space-y-2">
+<li><a class="text-on-surface-variant font-body-md text-body-md hover:text-secondary transition-colors" href="#">Donation Policy</a></li>
+<li><a class="text-on-surface-variant font-body-md text-body-md hover:text-secondary transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="text-on-surface-variant font-body-md text-body-md hover:text-secondary transition-colors" href="#">Contact Us</a></li>
+</ul>
+</div>
+</div>
+<div class="px-gutter py-4 max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-center text-sm text-on-surface-variant font-body-md">
+<p>© 2024 Human Kind Foundation. Bose Pukur Road, Kasba, Kolkata-700042. All rights reserved.</p>
+</div>
+</footer>
+</body></html>
